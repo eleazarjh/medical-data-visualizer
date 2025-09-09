@@ -1,0 +1,11 @@
+medical_data_visualizer/
+│
+├── main.py
+├── medical_data_visualizer.py
+├── test_module.py
+├── medical_examination.csv
+├── requirements.txt
+├── README.md
+├── .gitignore
+└── catplot.png
+└── heatmap.png
